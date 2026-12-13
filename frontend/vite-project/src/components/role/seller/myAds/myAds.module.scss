@@ -1,0 +1,310 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Manrope', sans-serif;
+    box-sizing: border-box;
+}
+
+.carSection {
+    width: 100%;
+    min-height: 175vh;
+    background-color: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    .mainBlock {
+        width: 75%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        margin: 0 auto;
+
+        h2 {
+            width: 100%;
+            font-size: 24px;
+            font-weight: 500;
+            color: #252525;
+
+            span {
+                color: #009661;
+            }
+        }
+
+        .searchContainer {
+            width: 100%;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            background: #fff;
+            border-radius: 6px;
+            padding: 4px 16px;
+            gap: 12px;
+
+            &:focus-within {
+                box-shadow: 0 0 50px 3px rgba(0, 0, 0, 0.2);
+            }
+
+            .searchIcon {
+                width: 24px;
+                height: 24px;
+            }
+
+            .searchInput {
+                flex: 1;
+                border: none;
+                outline: none;
+                font-size: 16px;
+            }
+
+            .addButton {
+                background: rgba(0, 150, 97, 0.1);
+                border: none;
+                border-radius: 6px;
+                padding: 10px 24px;
+                cursor: pointer;
+
+                p {
+                    font-size: 14px;
+                    background: linear-gradient(to bottom, rgb(40, 173, 136), rgb(35, 154, 121));
+                    background-clip: text;
+                    color: transparent;
+                    font-weight: 600;
+                }
+            }
+        }
+
+        .carBlock {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 35px;
+            width: 100%;
+
+            .card {
+                background: #fff;
+                border-radius: 12px;
+                display: flex;
+                justify-content: center;
+                cursor: pointer;
+                border: 1px solid #e8e9e8;
+                transition: box-shadow 0.3s ease;
+
+                &:hover {
+                    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+                }
+
+                .cardInner {
+                    width: 90%;
+                    padding: 20px 0;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 15px;
+                    justify-content: space-between;
+
+                    .imageWrapper {
+                        width: 100%;
+                        height: 200px;
+                        border-radius: 8px;
+                        overflow: hidden;
+                        background-color: #f0f0f0;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+
+                        .carImage {
+                            width: 100%;
+                            height: 100%;
+                            object-fit: cover;
+                        }
+
+                        .noImage {
+                            color: #8b959e;
+                            font-size: 14px;
+                        }
+                    }
+
+                    .titleBlock {
+                        width: 100%;
+                        display: flex;
+                        flex-direction: column;
+                        gap: 8px;
+
+                        .bodyType {
+                            font-size: 13px;
+                            color: #8b959e;
+                        }
+
+                        .carName {
+                            font-size: 16px;
+                            font-weight: 600;
+                            color: #252525;
+                            line-height: 1.4;
+                            overflow: hidden;
+                        }
+                    }
+
+                    .specsList {
+                        width: 100%;
+                        display: flex;
+                        justify-content: space-between;
+                        gap: 8px;
+
+                        li {
+                            flex: 1;
+                            height: 30px;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            background-color: #f9f9f9;
+                            font-size: 13px;
+                            border-radius: 4px;
+                            color: #252525;
+                            white-space: nowrap;
+                        }
+                    }
+
+                    .footer {
+                        border-top: 1px solid #e8e9e8;
+                        padding-top: 15px;
+                        margin-top: auto;
+                        width: 100%;
+                        height: 70px;
+                        position: relative;
+
+                        .sellerInfo {
+                            width: 100%;
+                            display: flex;
+                            justify-content: space-between;
+                            align-items: center;
+                            position: absolute;
+                            opacity: 1;
+                            transition: opacity 0.3s ease;
+                            z-index: 1;
+
+                            .locationIcon {
+                                display: flex;
+                                gap: 8px;
+                                align-items: center;
+
+                                img {
+                                    width: 20px;
+                                    height: 20px;
+                                }
+
+                                .sellerDetails {
+                                    display: flex;
+                                    flex-direction: column;
+                                    p {
+                                        font-size: 13px;
+                                        color: #8b959e;
+                                        &:first-child {
+                                            color: #252525;
+                                            font-weight: 500;
+                                        }
+                                    }
+                                }
+                            }
+
+                            .priceBlock {
+                                display: flex;
+                                align-items: center;
+                                justify-content: flex-end;
+
+                                p {
+                                    font-size: 20px;
+                                    font-weight: 700;
+                                    color: #252525;
+                                    white-space: nowrap;
+                                    span {
+                                        font-size: 16px;
+                                        font-weight: 500;
+                                        margin-left: 2px;
+                                    }
+                                }
+                            }
+                        }
+
+                        .actionsBtn {
+                            position: absolute;
+                            top: 0;
+                            left: 0;
+                            opacity: 0;
+                            transition: opacity 0.3s ease;
+                            z-index: 2;
+                            width: 100%;
+                            height: 100%;
+                            display: flex;
+                            align-items: center;
+                            justify-content: space-between;
+                            gap: 10px;
+
+                            a {
+                                text-decoration: none;
+                                width: 50%;
+                                height: 40px;
+                            }
+
+                            .editBtn {
+                                width: 100%;
+                                height: 100%;
+                                background-color: rgba($color: #009661, $alpha: 0.1);
+                                border: none;
+                                font-size: 14px;
+                                font-weight: 600;
+                                color: #009661;
+                                cursor: pointer;
+                                border-radius: 4px;
+                            }
+
+                            .deleteBtn {
+                                width: 50%;
+                                height: 40px;
+                                display: flex;
+                                align-items: center;
+                                justify-content: center;
+                                gap: 8px;
+                                background-color: rgba($color: #eb5757, $alpha: 0.1);
+                                border: none;
+                                font-size: 14px;
+                                font-weight: 600;
+                                color: #eb5757;
+                                cursor: pointer;
+                                border-radius: 4px;
+                            }
+                        }
+
+                        &:hover {
+                            .sellerInfo {
+                                opacity: 0;
+                            }
+
+                            .actionsBtn {
+                                opacity: 1;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        .addAds {
+            width: 12vw;
+            height: 56px;
+            background: #009661;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 20px;
+            transition: background 0.3s ease;
+
+            &:hover {
+                background: #007d50;
+            }
+        }
+    }
+}

@@ -1,0 +1,377 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+* {
+    font-family: 'Manrope', sans-serif;
+    padding: 0;
+    margin: 0;
+}
+
+.mainUsers {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    .blockHome {
+        width: 75%;
+        display: flex;
+        flex-direction: column;
+        gap: 60px;
+
+        .searchCar {
+            width: 100%;
+            min-height: 430px;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            gap: 30px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+
+            .leftBlock {
+                width: 62%;
+                min-height: 380px;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-evenly;
+                gap: 20px;
+
+                .tabs {
+                    width: 100%;
+                    display: flex;
+                    justify-content: space-evenly;
+                    align-items: center;
+                    gap: 8px;
+                    flex-wrap: wrap;
+
+                    button {
+                        min-height: 46px;
+                        border: none;
+                        background: #f1f1f1;
+                        border-radius: 8px;
+                        cursor: pointer;
+                        font-size: 16px;
+                        font-weight: 500;
+                        transition: background 0.3s ease;
+
+                        &.active {
+                            background: #009661;
+                            color: white;
+                        }
+                    }
+                }
+
+                .inputSearch {
+                    width: 100%;
+                    display: grid;
+                    grid-template-columns: repeat(3, 1fr);
+                    gap: 22px;
+
+                    .inputCar {
+                        min-height: 75px;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: space-evenly;
+                        gap: 8px;
+
+                        label {
+                            font-size: 16px;
+                            color: #555;
+                        }
+
+                        input {
+                            width: 100%;
+                            height: 45px;
+                            border: 1px solid #ddd;
+                            border-radius: 6px;
+                            font-size: 17px;
+                            outline: none;
+
+                            &:focus {
+                                border-color: #009661;
+                            }
+                        }
+                    }
+                }
+
+                .btnSearch {
+                    width: 100%;
+                    display: flex;
+                    justify-content: flex-end;
+
+                    button {
+                        min-height: 50px;
+                        background: #009661;
+                        color: white;
+                        border: none;
+                        border-radius: 8px;
+                        font-size: 18px;
+                        font-weight: 600;
+                        cursor: pointer;
+                        transition: background 0.3s ease;
+
+                        &:hover {
+                            background: #007d50;
+                        }
+                    }
+                }
+            }
+
+            .rightBlock {
+                width: 32%;
+                min-height: 380px;
+                flex-shrink: 0;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                .featuredAd {
+                    width: 90%;
+                    height: 360px;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: space-evenly;
+                    align-items: center;
+                    border-radius: 12px;
+                    overflow: hidden;
+                    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+                    background: white;
+
+                    img {
+                        width: 100%;
+                        height: 220px;
+                        object-fit: cover;
+                    }
+
+                    .adInfo {
+                        width: 90%;
+                        height: 125px;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: space-evenly;
+                        gap: 6px;
+
+                        h3 {
+                            font-size: 20px;
+                            color: #252525;
+                        }
+
+                        .subtitle {
+                            color: #666;
+                            font-size: 16px;
+                        }
+
+                        .priceBlock {
+                            width: 100%;
+                            display: flex;
+                            justify-content: space-between;
+                            align-items: center;
+                            gap: 10px;
+                            font-size: 14px;
+
+                            .price {
+                                font-size: 22px;
+                                font-weight: 700;
+                                color: #009661;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        .topAds {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+
+            h2 {
+                font-size: 34px;
+                font-weight: 600;
+                color: #252525;
+            }
+
+            .gridCar {
+                width: 100%;
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 30px;
+            }
+        }
+
+        .gridCarBlock {
+            width: 100%;
+            min-height: 300px;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            align-items: center;
+            gap: 10px;
+
+            &:hover {
+                transform: translateY(-6px);
+            }
+
+            img {
+                width: 100%;
+                height: 200px;
+                object-fit: cover;
+            }
+
+            h4 {
+                width: 90%;
+                font-size: 19px;
+                font-weight: 600;
+                color: #252525;
+                line-height: 1.4;
+            }
+
+            .subtitle {
+                width: 90%;
+                color: #666;
+                font-size: 16px;
+            }
+
+            .bottomInfo {
+                width: 90%;
+                min-height: 45px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                gap: 12px;
+                border-top: 1px solid #eee;
+
+                .location {
+                    font-size: 15px;
+                    color: #8b959e;
+                }
+
+                .price {
+                    font-weight: 700;
+                    color: #009661;
+                    font-size: 21px;
+                }
+            }
+        }
+
+        .moreBtn {
+            min-height: 52px;
+            display: block;
+            background: #009661;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.3s ease;
+
+            &:hover {
+                background: #007d50;
+            }
+        }
+
+        .ourSellers {
+            width: 100%;
+            height: 260px;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            background: white;
+            border-radius: 12px;
+
+            .sellers {
+                width: 90%;
+                height: 85%;
+                display: flex;
+                align-items: center;
+                justify-content: space-evenly;
+                gap: 40px;
+
+                .leftText {
+                    width: 45%;
+                    height: 80%;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: space-evenly;
+
+                    .textMain {
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: space-evenly;
+                        gap: 14px;
+
+                        h2 {
+                            font-size: 30px;
+                            color: #252525;
+                        }
+
+                        p {
+                            color: #666;
+                            font-size: 17px;
+                            line-height: 1.6;
+                        }
+                    }
+
+                    .showAllBtn {
+                        align-self: flex-start;
+                        min-height: 48px;
+                        background: #009661;
+                        color: white;
+                        border: none;
+                        border-radius: 8px;
+                        font-size: 17px;
+                        font-weight: 600;
+                        cursor: pointer;
+                    }
+                }
+
+                .rightPhoto {
+                    width: 45%;
+                    height: 80%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+
+                    img {
+                        width: 100%;
+                        height: 100%;
+                        object-fit: contain;
+                        border-radius: 10px;
+                    }
+                }
+            }
+        }
+
+        .recentlyViewed {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+
+            h2 {
+                font-size: 34px;
+                font-weight: 600;
+                color: #252525;
+            }
+
+            .gridCar {
+                width: 100%;
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 30px;
+            }
+        }
+    }
+}
